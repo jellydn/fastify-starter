@@ -130,8 +130,8 @@ importers:
         specifier: 10.1.0
         version: 10.1.0
       fast-json-stringify:
-        specifier: 7.4.2
-        version: 7.4.2
+        specifier: 8.0.3
+        version: 8.0.3
       husky:
         specifier: 9.1.7
         version: 9.1.7
@@ -885,6 +885,9 @@ packages:
 
   '@fastify/merge-json-schemas@0.2.1':
     resolution: {integrity: sha512-OA3KGBCy6KtIvLf8DINC5880o5iBlDX4SxzLQS8HorJAbqluzLRn80UXU0bxZn7UOFhFgpRJDasfwn9nG4FG4A==}
+
+  '@fastify/merge-json-schemas@1.0.0':
+    resolution: {integrity: sha512-baIvviKC5gzxMQeJMw/zQTJMzkvmNIz1tT16P3GiT84l3bGJ098tz2Cr/vfAZo8GNlKdCHiHkTFXgudVJDMcFw==}
 
   '@fastify/multipart@9.4.0':
     resolution: {integrity: sha512-Z404bzZeLSXTBmp/trCBuoVFX28pM7rhv849Q5TsbTFZHuk1lc4QjQITTPK92DKVpXmNtJXeHSSc7GYvqFpxAQ==}
@@ -3162,6 +3165,9 @@ packages:
   fast-json-stringify@7.4.2:
     resolution: {integrity: sha512-8ny81GoeOLzhwDjwZ2i8yvjpVvWRgKwYufeOU4oUV9vucQWIq5w3EXL/Ey13uTecitDmjowZvetJchlA0oelyw==}
 
+  fast-json-stringify@8.0.3:
+    resolution: {integrity: sha512-PJBbFts+yA7yWpa3cCUhgigDADOuLVq6hgYjP6gOvjNFfuNwOjmnSh8DuRa68KNLPpFiMzAU9Ux4OxiDDAnzKw==}
+
   fast-querystring@1.1.2:
     resolution: {integrity: sha512-g6KuKWmFXc0fID8WWH0jit4g0AGBoJhCkJMb1RmbsSEUNvQ+ZC8D6CUZ+GtF8nMzSPXnhiePyyqqipzNNEnHjg==}
 
@@ -3648,6 +3654,9 @@ packages:
 
   json-schema-ref-resolver@3.0.0:
     resolution: {integrity: sha512-hOrZIVL5jyYFjzk7+y7n5JDzGlU8rfWDuYyHwGa2WA8/pcmMHezp2xsVwxrebD/Q9t8Nc5DboieySDpCp4WG4A==}
+
+  json-schema-ref-resolver@4.0.0:
+    resolution: {integrity: sha512-OUsW4joLqLKwdTREp3gl1mmllidVzG0fx+CsXVdsJXHq/AhkIjNlEFvz2bLdBVmpmye9sn0eCgk0wHPbTdv1+w==}
 
   json-schema-resolver@3.0.0:
     resolution: {integrity: sha512-HqMnbz0tz2DaEJ3ntsqtx3ezzZyDE7G56A/pPY/NGmrPu76UzsWquOpHFRAf5beTNXoH2LU5cQePVvRli1nchA==}
@@ -5629,6 +5638,10 @@ snapshots:
       helmet: 8.3.0
 
   '@fastify/merge-json-schemas@0.2.1':
+    dependencies:
+      dequal: 2.0.3
+
+  '@fastify/merge-json-schemas@1.0.0':
     dependencies:
       dequal: 2.0.3
 
@@ -8592,6 +8605,15 @@ snapshots:
       json-schema-ref-resolver: 3.0.0
       rfdc: 1.4.1
 
+  fast-json-stringify@8.0.3:
+    dependencies:
+      '@fastify/merge-json-schemas': 1.0.0
+      ajv: 8.20.0
+      ajv-formats: 3.0.1(ajv@8.20.0)
+      fast-uri: 4.1.4
+      json-schema-ref-resolver: 4.0.0
+      rfdc: 1.4.1
+
   fast-querystring@1.1.2:
     dependencies:
       fast-decode-uri-component: 1.0.1
@@ -9118,6 +9140,10 @@ snapshots:
   json-parse-even-better-errors@5.0.0: {}
 
   json-schema-ref-resolver@3.0.0:
+    dependencies:
+      dequal: 2.0.3
+
+  json-schema-ref-resolver@4.0.0:
     dependencies:
       dequal: 2.0.3
 
