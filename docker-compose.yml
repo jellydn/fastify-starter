@@ -2,7 +2,7 @@ version: "3.8"
 
 services:
   reverse-proxy:
-    image: traefik:v3.7@sha256:b6dce0b5902ca369f049d44a97f4932856472682764e2572f760694a9e61c968
+    image: traefik:v3.8@sha256:1b619d8d1a5b81c0669c88bb131d09e8fbf578f5105e6d4bc516121ef7db0a09
     command:
       - "--api.insecure=true"
       - "--providers.docker"
